@@ -2,6 +2,13 @@
    "name": "setup-kubectl-action",
    "version": "5.2.0",
    "private": true,
+   "devEngines": {
+      "packageManager": {
+         "name": "npm",
+         "version": ">=11.10.0",
+         "onFail": "error"
+      }
+   },
    "main": "lib/index.js",
    "type": "module",
    "scripts": {
