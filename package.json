@@ -2,6 +2,13 @@
    "name": "setup-kubectl-action",
    "version": "5.2.0",
    "private": true,
+   "devEngines": {
+      "packageManager": {
+         "name": "npm",
+         "version": ">=11.10.0",
+         "onFail": "error"
+      }
+   },
    "main": "lib/index.js",
    "type": "module",
    "scripts": {
@@ -27,7 +34,7 @@
       "@actions/tool-cache": "^4.0.0"
    },
    "devDependencies": {
-      "@types/node": "^26.6.12",
+      "@types/node": "^26.6.11",
       "esbuild": "^0.28.2",
       "husky": "^9.1.7",
       "prettier": "3.10.2",
